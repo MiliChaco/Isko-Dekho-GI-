@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Amna</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background: linear-gradient(135deg,#ffd1dc,#ffe5ec);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family: Arial, sans-serif;
+}
+
+.box{
+    background:white;
+    width:90%;
+    max-width:420px;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+h1{font-size:30px;color:#ff4d6d;}
+h2{font-size:24px;color:#ff6f91;}
+p{font-size:18px;color:#444;}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    margin:12px;
+    background:#ff4d6d;
+    color:white;
+    border-radius:30px;
+    font-size:18px;
+    text-decoration:none;
+}
+
+.gift{font-size:80px;}
+.arrow{font-size:50px;}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>🌸 Assalam o Alaikum 🌸</h1>
+    <p>Kia aap is surprise ko open karna chahti ho?</p>
+    <a href="#step2" class="btn">Yes 💕</a>
+</div>
+
+<!-- STEP 2 -->
+<div id="step2" class="box" style="display:none;">
+    <h2>🎁 Gift Locked 🎁</h2>
+    <p>Kia hum aagay barhain?</p>
+    <a href="#step3" class="btn">Yes ✨</a>
+</div>
+
+<!-- STEP 3 -->
+<div id="step3" class="box" style="display:none;">
+    <p>Gift open karne ke liye click karo</p>
+    <div class="gift">🎁</div>
+    <a href="#step4" class="btn">Open Gift</a>
+</div>
+
+<!-- STEP 4 -->
+<div id="step4" class="box" style="display:none;">
+    <p>Aap ke liye ek khaas message hai 💌</p>
+    <p>Arrow ko click karo ⬇️</p>
+    <div class="arrow">⬇️</div>
+    <a href="#final" class="btn">Continue</a>
+</div>
+
+<!-- FINAL -->
+<div id="final" class="box" style="display:none;">
+    <h1>💖 Thank You So Much 💖</h1>
+    <h2>Amna 🌸</h2>
+    <p>You are truly special ✨</p>
+</div>
+
+<script>
+if(location.hash){
+    document.querySelectorAll('.box').forEach(b=>b.style.display='none');
+    let id=location.hash.replace('#','');
+    let el=document.getElementById(id);
+    if(el) el.style.display='block';
+}
+</script>
+
+</body>
+</html>
